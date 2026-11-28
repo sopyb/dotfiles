@@ -10,7 +10,7 @@
     bitwarden-cli
     bitwarden-desktop
 
-    tor-browser
+    # tor-browser
     qbittorrent
 
     piper
