@@ -20,7 +20,7 @@ in
     rustup
   ] ++ utils.addJetbrainsPlugins [
     # android-studio
-    jetbrains.clion ## llvm & university work
+    # jetbrains.clion ## llvm & university work # TODO: investigate insecure
     # jetbrains.webstorm ## random web projects - Portfolio time
     # jetbrains.rust-rover ## sheesh
     # jetbrains.pycharm ## not python... NOT PYTHON
