@@ -13,7 +13,7 @@
       nextcloud = true;
       nginx = true;
       overleaf = true;
-      ollama = true;
+      ollama = false;
       sshd = true;
       sunshine = true;
       vaultwarden = true;
