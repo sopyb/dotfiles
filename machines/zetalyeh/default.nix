@@ -11,7 +11,15 @@
     ];
 
   environment.systemPackages = [ pkgs.btrfs-progs ];
-  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "ahci" "usb_storage" "usbhid" "sd_mod" "sr_mod" ];
+  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "ahci" "usb_storage" "usbhid" "sd_mod" "sr_mod" "vfio_pci" "vfio" "vfio_iommu_type1" ];
+  boot.kernelParams = [
+    "vfio-pci.ids=10de:2488,10de:228b"
+  ];
+  boot.extraModprobeConfig = ''
+    softdep nvidia pre: vfio-pci
+    softdep nouveau pre: vfio-pci
+    softdep drm pre: vfio-pci
+  '';
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ ];
   boot.extraModulePackages = [ ];
@@ -129,3 +137,4 @@
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 }
+
