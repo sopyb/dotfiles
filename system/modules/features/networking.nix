@@ -10,6 +10,9 @@
 
       "130.61.169.33 omegantes.sopy.one"
       "  5.45.96.148 yotemen.sopy.one"
+
+      "    127.0.0.1 www.lennardigital.com"
+      "    127.0.0.1 rhea.exsilia.net"
     ];
 
     wireless.iwd.enable = true;
