@@ -7,6 +7,7 @@
   imports =
     [
       (self + /system/hardware/nvidia_proprietary.nix)
+      (self + /system/hardware/bluetooth.nix)
       (modulesPath + "/installer/scan/not-detected.nix")
     ];
 
