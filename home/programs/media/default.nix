@@ -48,7 +48,7 @@
     mangohud
 
     # wine stuff
-    stable.bottles
+    (bottles.override { removeWarningPopup = true; })
     protontricks
 
     # media creation
