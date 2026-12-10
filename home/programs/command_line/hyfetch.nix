@@ -8,9 +8,9 @@
       {
         type = "title";
         color = {
-          user = "red";
+          user = "38;2;167;35;207";
           at = "white";
-          host = "red";
+          host = "38;2;156;156;156";
         };
       }
       {
@@ -45,12 +45,12 @@
       }
       {
         type = "theme";
-        key = "";
+        key = "";
         keyColor = "cyan";
       }
       {
         type = "icons";
-        key = "";
+        key = "";
         keyColor = "yellow";
       }
       {
@@ -85,7 +85,7 @@
       }
       {
         type = "memory";
-        key = "";
+        key = "";
         keyColor = "green";
       }
       {
