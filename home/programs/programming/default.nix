@@ -21,6 +21,8 @@ in
   ] ++ utils.addJetbrainsPlugins [
     # android-studio
 
+    datagrip ## University work
+
     # TODO: insecure fixed in 2026.3.0.3 (hopefully) https://github.com/NixOS/nixpkgs/pull/593357
     # jetbrains.rider
     # jetbrains.clion ## llvm & university work
@@ -30,7 +32,6 @@ in
     # jetbrains.pycharm ## not python... NOT PYTHON
     # jetbrains.phpstorm ## Universuty work
     # jetbrains.idea ## University work
-    # jetbrains.datagrip ## University work
     # jetbrains.goland
   ];
 }
