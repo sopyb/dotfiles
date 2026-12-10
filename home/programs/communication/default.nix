@@ -5,6 +5,7 @@
     commet-chat
     custom.equicord
     element-desktop
+    fluxer-bin
     teams-for-linux
     thunderbird
     signal-desktop
