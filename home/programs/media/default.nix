@@ -27,7 +27,10 @@
     emerald-legacy-launcher
     samrewritten
     steam
+
+    #screenshare stuff
     moonlight-qt
+    rustdesk-flutter
 
     # mod managers
     olympus
