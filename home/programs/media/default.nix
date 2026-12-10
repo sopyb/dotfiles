@@ -49,6 +49,7 @@
 
     # wine stuff
     (bottles.override { removeWarningPopup = true; })
+    lutris
     protontricks
 
     # media creation
