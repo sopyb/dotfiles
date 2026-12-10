@@ -20,7 +20,11 @@ in
     rustup
   ] ++ utils.addJetbrainsPlugins [
     # android-studio
-    # jetbrains.clion ## llvm & university work # TODO: investigate insecure
+
+    # TODO: insecure fixed in 2026.3.0.3 (hopefully) https://github.com/NixOS/nixpkgs/pull/593357
+    # jetbrains.rider
+    # jetbrains.clion ## llvm & university work
+
     # jetbrains.webstorm ## random web projects - Portfolio time
     # jetbrains.rust-rover ## sheesh
     # jetbrains.pycharm ## not python... NOT PYTHON
@@ -28,6 +32,5 @@ in
     # jetbrains.idea ## University work
     # jetbrains.datagrip ## University work
     # jetbrains.goland
-    # jetbrains.rider ## I guess we are doing Avicii invector mods now (i guess not)
   ];
 }
