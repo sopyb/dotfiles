@@ -54,11 +54,6 @@
           };
         };
       };
-
-    # TODO: setup later
-    # immich-public-proxy = {
-    #   enable = true;
-    # };
   };
 
   users.users.immich.extraGroups = [ "video" "render" ];
