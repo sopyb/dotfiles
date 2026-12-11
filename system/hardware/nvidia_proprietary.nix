@@ -18,7 +18,11 @@
     open = lib.mkDefault false;
     nvidiaSettings = lib.mkDefault true;
     package = lib.mkDefault config.boot.kernelPackages.nvidiaPackages.latest;
+
+    nvidiaPersistenced = true;
   };
+
+  boot.kernelModules = [ "nvidia_uvm" ];
 
   services.xserver = {
     enable = true;
