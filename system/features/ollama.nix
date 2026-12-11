@@ -8,6 +8,8 @@
       package = pkgs.ollama-cuda;
     };
 
+    open-webui.enable = true;
+
     # ??????? tf was I on about
     # postgresql = {
     #   enable = true;
