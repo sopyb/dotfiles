@@ -21,8 +21,6 @@
 
         firefox-devtools.vscode-firefox-debug
 
-        github.copilot
-        github.copilot-chat
         github.vscode-github-actions
         github.vscode-pull-request-github
 
